@@ -643,6 +643,91 @@ form button:hover {
 }
 
 
+/* ================= LOGIN ================= */
+
+.login-page {
+    min-height: calc(100vh - 75px);
+    padding: 70px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(rgba(5, 74, 35, 0.78), rgba(5, 74, 35, 0.78)),
+        url("https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1800&q=85");
+    background-size: cover;
+    background-position: center;
+}
+
+.login-card {
+    width: min(100%, 430px);
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.18);
+}
+
+.login-card h1 {
+    font-size: 38px;
+    margin: 8px 0 10px;
+}
+
+.login-card > p {
+    color: #647168;
+    margin-bottom: 20px;
+}
+
+.login-card form {
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.login-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+.login-options label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0;
+}
+
+.login-options input {
+    width: auto;
+}
+
+.login-options a,
+.login-signup a {
+    color: #079447;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-signup {
+    text-align: center;
+    margin-top: 22px;
+    color: #647168;
+}
+
+#loginToast {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    background: #073b20;
+    color: white;
+    padding: 18px 25px;
+    border-radius: 12px;
+    display: none;
+    z-index: 2000;
+}
+
+
 /* ================= TOAST ================= */
 
 #toast {
@@ -728,7 +813,7 @@ footer p {
     }
 
     .nav-btn {
-        display: none;
+        display: inline-block;
     }
 
     .hero {
@@ -761,6 +846,15 @@ footer p {
 
     .pickup-section {
         padding: 50px 5%;
+    }
+
+    .login-page {
+        min-height: calc(100vh - 135px);
+        padding: 45px 20px;
+    }
+
+    .login-card {
+        padding: 30px 22px;
     }
 
 }
