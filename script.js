@@ -6,13 +6,37 @@ async function getWeather() {
     const city = "Visakhapatnam";
 
     const url =
-        `https://api.openweathermap.org/data/2.5/weather?q=${Visakhapatnam}&appid=${406e9303ee555ba9a4c4be12fdaa57e7}&units=metric`;
+        `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(city)}&appid=${API_KEY}&units=metric`;
 
     const response = await fetch(url);
 
     const data = await response.json();
 
     console.log(data);
+}
+
+
+// ================= LOGIN =================
+
+const loginForm = document.getElementById("loginForm");
+
+if (loginForm) {
+
+    loginForm.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        const toast = document.getElementById("loginToast");
+
+        toast.textContent = "✅ Login successful!";
+        toast.style.display = "block";
+
+        setTimeout(() => {
+            toast.style.display = "none";
+        }, 3000);
+
+    });
+
 }
 
 getWeather();

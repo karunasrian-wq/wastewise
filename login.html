@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WasteWise | Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">♻ WasteWise</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="recycle.html">Recycle</a>
+        <a href="how.html">How It Works</a>
+        <a href="pickup.html">Request Pickup</a>
+    </nav>
+
+    <a href="login.html" class="nav-btn">Login</a>
+</header>
+
+<main class="login-page">
+    <section class="login-card" aria-labelledby="login-title">
+        <p class="small-title">WELCOME BACK</p>
+        <h1 id="login-title">Login to WasteWise</h1>
+        <p>Manage your pickups and recycling activity.</p>
+
+        <form id="loginForm">
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                autocomplete="email"
+                required
+            >
+
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                minlength="6"
+                required
+            >
+
+            <div class="login-options">
+                <label for="remember">
+                    <input type="checkbox" id="remember">
+                    Remember me
+                </label>
+                <a href="#">Forgot password?</a>
+            </div>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p class="login-signup">
+            New to WasteWise?
+            <a href="login.html">Create an account</a>
+        </p>
+    </section>
+</main>
+
+<div id="loginToast"></div>
+
+<footer>
+    <h2>♻ WasteWise</h2>
+    <p>Making waste management smarter.</p>
+    <p>© <span id="year"></span> WasteWise</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
